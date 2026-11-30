@@ -12,6 +12,7 @@ import HeroSearch from '../components/HeroSearch';
 import AnnouncementBar from '../components/AnnouncementBar';
 import HomeJsonLd from '../components/HomeJsonLd';
 import AmarSherpurBanner from '../components/AmarSherpurBanner';
+import SherpurGameBanner from '../components/SherpurGameBanner';
 import InstallButton from '../components/InstallButton';
 import { formatBloodDate } from '../lib/bloodFormat';
 import { formatPrice, timeAgo as timeAgoFmt, toBn } from '../lib/format';
@@ -303,6 +304,7 @@ export default async function HomePage() {
         )}
 
         <AmarSherpurBanner />
+        <SherpurGameBanner />
         
         {/* Category Grid */}
         <section id="categories" className="px-4 pt-4 pb-10 scroll-mt-20">
