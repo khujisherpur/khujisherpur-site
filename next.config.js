@@ -16,6 +16,10 @@ const securityHeaders = [
 const nextConfig = {
   // রেসপন্সে "X-Powered-By: Next.js" না পাঠানো
   poweredByHeader: false,
+  // গেমের ঠিকানা থেকে .html বাদ দেওয়া
+  async rewrites() {
+    return [{ source: '/chinosherpur-game', destination: '/chinosherpur-game.html' }];
+  },
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }];
   },
